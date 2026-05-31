@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Build Artifacts
+GeminiStatus.app/
+*.o
+*.swiftdoc
+*.swiftmodule
+*.swiftsourceinfo
+
+# User Settings
+xcuserdata/
+
+# Misc
+.gemini/
+*.log
